@@ -1,0 +1,9 @@
+{
+  "reporter": "cypress-qatouch-reporter",
+  "reporterOptions": {
+    "domain": "protrial",
+    "apiToken": "9290c96644f165552b936895e6fd8ef16d91cc8d3b0510107f2e1476723afe20",
+    "projectKey": "Mln7",
+    "testRunId": "vaZrM"
+  }
+}
